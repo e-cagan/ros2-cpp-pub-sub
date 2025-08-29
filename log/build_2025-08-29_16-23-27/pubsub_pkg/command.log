@@ -1,0 +1,6 @@
+Invoking command in '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/cagan/cpp-pubsub_ws/src/pubsub_pkg -DCMAKE_INSTALL_PREFIX=/home/cagan/cpp-pubsub_ws/install/pubsub_pkg
+Invoked command in '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/cagan/cpp-pubsub_ws/src/pubsub_pkg -DCMAKE_INSTALL_PREFIX=/home/cagan/cpp-pubsub_ws/install/pubsub_pkg
+Invoking command in '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cagan/cpp-pubsub_ws/build/pubsub_pkg -- -j8 -l8
+Invoked command in '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cagan/cpp-pubsub_ws/build/pubsub_pkg -- -j8 -l8
+Invoking command in '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cagan/cpp-pubsub_ws/build/pubsub_pkg
+Invoked command in '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cagan/cpp-pubsub_ws/build/pubsub_pkg

@@ -1,0 +1,146 @@
+[0.000000] (-) TimerEvent: {}
+[0.000167] (pubsub_pkg) JobQueued: {'identifier': 'pubsub_pkg', 'dependencies': OrderedDict()}
+[0.000427] (pubsub_pkg) JobStarted: {'identifier': 'pubsub_pkg'}
+[0.005531] (pubsub_pkg) JobProgress: {'identifier': 'pubsub_pkg', 'progress': 'cmake'}
+[0.005818] (pubsub_pkg) Command: {'cmd': ['/usr/bin/cmake', '/home/cagan/cpp-pubsub_ws/src/pubsub_pkg', '-DCMAKE_INSTALL_PREFIX=/home/cagan/cpp-pubsub_ws/install/pubsub_pkg'], 'cwd': '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'cagan'), ('LC_TIME', 'tr_TR.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/cagan'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/cagan/cpp-pubsub_ws/src'), ('TERM_PROGRAM_VERSION', '1.103.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'tr_TR.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '34987'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '35317'), ('BUNDLED_DEBUGPY_PATH', '/home/cagan/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '40989'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'cagan'), ('JOURNAL_STREAM', '8:433353'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'cagan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/cagan/.local/bin:/opt/ros/humble/bin:/home/cagan/.cargo/bin:/home/cagan/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/cagan/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/cagan/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('SESSION_MANAGER', 'local/cagan-Laptop:@/tmp/.ICE-unix/35294,unix/cagan-Laptop:/tmp/.ICE-unix/35294'), ('INVOCATION_ID', '0affc17eb55a49b394eb39ce081c3d31'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'tr_TR.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/cagan/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-b998d9533ec3f89f.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'tr_TR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-6380a23b00.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'tr_TR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'tr_TR.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'tr_TR.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'tr_TR.UTF-8'), ('LC_PAPER', 'tr_TR.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.063270] (pubsub_pkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099944] (-) TimerEvent: {}
+[0.120334] (pubsub_pkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.127603] (pubsub_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.173100] (pubsub_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.177917] (pubsub_pkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.178228] (pubsub_pkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.178676] (pubsub_pkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.180994] (pubsub_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.200064] (-) TimerEvent: {}
+[0.234145] (pubsub_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.238915] (pubsub_pkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.239124] (pubsub_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.239493] (pubsub_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.243622] (pubsub_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.300171] (-) TimerEvent: {}
+[0.348238] (pubsub_pkg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.400300] (-) TimerEvent: {}
+[0.411337] (pubsub_pkg) StdoutLine: {'line': b'-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.451551] (pubsub_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.456878] (pubsub_pkg) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.466806] (pubsub_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.481226] (pubsub_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.499664] (pubsub_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.500371] (-) TimerEvent: {}
+[0.539515] (pubsub_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.541989] (pubsub_pkg) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.599727] (pubsub_pkg) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.600456] (-) TimerEvent: {}
+[0.618984] (pubsub_pkg) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.644755] (pubsub_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.650886] (pubsub_pkg) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.696101] (pubsub_pkg) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.696435] (pubsub_pkg) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.700552] (-) TimerEvent: {}
+[0.744814] (pubsub_pkg) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.745599] (pubsub_pkg) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.784794] (pubsub_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.800649] (-) TimerEvent: {}
+[0.836751] (pubsub_pkg) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.836976] (pubsub_pkg) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[0.837040] (pubsub_pkg) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.837471] (pubsub_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.838206] (pubsub_pkg) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.838294] (pubsub_pkg) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.838509] (pubsub_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.839411] (pubsub_pkg) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.845575] (pubsub_pkg) StdoutLine: {'line': b'-- Generating done\n'}
+[0.848171] (pubsub_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/cagan/cpp-pubsub_ws/build/pubsub_pkg\n'}
+[0.853969] (pubsub_pkg) CommandEnded: {'returncode': 0}
+[0.854540] (pubsub_pkg) JobProgress: {'identifier': 'pubsub_pkg', 'progress': 'build'}
+[0.855024] (pubsub_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg', '--', '-j8', '-l8'], 'cwd': '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'cagan'), ('LC_TIME', 'tr_TR.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/cagan'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/cagan/cpp-pubsub_ws/src'), ('TERM_PROGRAM_VERSION', '1.103.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'tr_TR.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '34987'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '35317'), ('BUNDLED_DEBUGPY_PATH', '/home/cagan/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '40989'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'cagan'), ('JOURNAL_STREAM', '8:433353'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'cagan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/cagan/.local/bin:/opt/ros/humble/bin:/home/cagan/.cargo/bin:/home/cagan/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/cagan/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/cagan/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('SESSION_MANAGER', 'local/cagan-Laptop:@/tmp/.ICE-unix/35294,unix/cagan-Laptop:/tmp/.ICE-unix/35294'), ('INVOCATION_ID', '0affc17eb55a49b394eb39ce081c3d31'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'tr_TR.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/cagan/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-b998d9533ec3f89f.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'tr_TR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-6380a23b00.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'tr_TR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'tr_TR.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'tr_TR.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'tr_TR.UTF-8'), ('LC_PAPER', 'tr_TR.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.887100] (pubsub_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/listener.dir/src/subscriber.cpp.o\x1b[0m\n'}
+[0.887233] (pubsub_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/talker.dir/src/publisher.cpp.o\x1b[0m\n'}
+[0.900746] (-) TimerEvent: {}
+[1.001021] (-) TimerEvent: {}
+[1.101292] (-) TimerEvent: {}
+[1.201623] (-) TimerEvent: {}
+[1.301993] (-) TimerEvent: {}
+[1.402349] (-) TimerEvent: {}
+[1.502693] (-) TimerEvent: {}
+[1.603054] (-) TimerEvent: {}
+[1.703470] (-) TimerEvent: {}
+[1.803863] (-) TimerEvent: {}
+[1.904217] (-) TimerEvent: {}
+[2.004578] (-) TimerEvent: {}
+[2.104824] (-) TimerEvent: {}
+[2.205170] (-) TimerEvent: {}
+[2.305437] (-) TimerEvent: {}
+[2.405820] (-) TimerEvent: {}
+[2.506082] (-) TimerEvent: {}
+[2.606468] (-) TimerEvent: {}
+[2.706711] (-) TimerEvent: {}
+[2.807033] (-) TimerEvent: {}
+[2.907378] (-) TimerEvent: {}
+[3.007652] (-) TimerEvent: {}
+[3.107889] (-) TimerEvent: {}
+[3.208219] (-) TimerEvent: {}
+[3.308485] (-) TimerEvent: {}
+[3.408790] (-) TimerEvent: {}
+[3.509084] (-) TimerEvent: {}
+[3.609368] (-) TimerEvent: {}
+[3.709660] (-) TimerEvent: {}
+[3.809951] (-) TimerEvent: {}
+[3.910239] (-) TimerEvent: {}
+[3.990558] (pubsub_pkg) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable talker\x1b[0m\n'}
+[4.010342] (-) TimerEvent: {}
+[4.110602] (-) TimerEvent: {}
+[4.151867] (pubsub_pkg) StdoutLine: {'line': b'[ 75%] Built target talker\n'}
+[4.210692] (-) TimerEvent: {}
+[4.310938] (-) TimerEvent: {}
+[4.411246] (-) TimerEvent: {}
+[4.511592] (-) TimerEvent: {}
+[4.611941] (-) TimerEvent: {}
+[4.712305] (-) TimerEvent: {}
+[4.812650] (-) TimerEvent: {}
+[4.912967] (-) TimerEvent: {}
+[5.013305] (-) TimerEvent: {}
+[5.113641] (-) TimerEvent: {}
+[5.213993] (-) TimerEvent: {}
+[5.314341] (-) TimerEvent: {}
+[5.414709] (-) TimerEvent: {}
+[5.515065] (-) TimerEvent: {}
+[5.615407] (-) TimerEvent: {}
+[5.715752] (-) TimerEvent: {}
+[5.816123] (-) TimerEvent: {}
+[5.916455] (-) TimerEvent: {}
+[6.016783] (-) TimerEvent: {}
+[6.117149] (-) TimerEvent: {}
+[6.217497] (-) TimerEvent: {}
+[6.317766] (-) TimerEvent: {}
+[6.341775] (pubsub_pkg) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable listener\x1b[0m\n'}
+[6.417972] (-) TimerEvent: {}
+[6.518335] (-) TimerEvent: {}
+[6.579507] (pubsub_pkg) StdoutLine: {'line': b'[100%] Built target listener\n'}
+[6.586066] (pubsub_pkg) CommandEnded: {'returncode': 0}
+[6.586542] (pubsub_pkg) JobProgress: {'identifier': 'pubsub_pkg', 'progress': 'install'}
+[6.592007] (pubsub_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg'], 'cwd': '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'cagan'), ('LC_TIME', 'tr_TR.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/cagan'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/cagan/cpp-pubsub_ws/src'), ('TERM_PROGRAM_VERSION', '1.103.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'tr_TR.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '34987'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '35317'), ('BUNDLED_DEBUGPY_PATH', '/home/cagan/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '40989'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'cagan'), ('JOURNAL_STREAM', '8:433353'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'cagan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/cagan/.local/bin:/opt/ros/humble/bin:/home/cagan/.cargo/bin:/home/cagan/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/cagan/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/cagan/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('SESSION_MANAGER', 'local/cagan-Laptop:@/tmp/.ICE-unix/35294,unix/cagan-Laptop:/tmp/.ICE-unix/35294'), ('INVOCATION_ID', '0affc17eb55a49b394eb39ce081c3d31'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'tr_TR.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/cagan/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-b998d9533ec3f89f.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'tr_TR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-6380a23b00.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'tr_TR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'tr_TR.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'tr_TR.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/cagan/cpp-pubsub_ws/build/pubsub_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'tr_TR.UTF-8'), ('LC_PAPER', 'tr_TR.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.596744] (pubsub_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.596851] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/lib/pubsub_pkg/talker\n'}
+[6.597442] (pubsub_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/cagan/cpp-pubsub_ws/install/pubsub_pkg/lib/pubsub_pkg/talker" to ""\n'}
+[6.597481] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/lib/pubsub_pkg/listener\n'}
+[6.599204] (pubsub_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/cagan/cpp-pubsub_ws/install/pubsub_pkg/lib/pubsub_pkg/listener" to ""\n'}
+[6.599246] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/ament_index/resource_index/package_run_dependencies/pubsub_pkg\n'}
+[6.599301] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/ament_index/resource_index/parent_prefix_path/pubsub_pkg\n'}
+[6.599352] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/pubsub_pkg/environment/ament_prefix_path.sh\n'}
+[6.599409] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/pubsub_pkg/environment/ament_prefix_path.dsv\n'}
+[6.599466] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/pubsub_pkg/environment/path.sh\n'}
+[6.599520] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/pubsub_pkg/environment/path.dsv\n'}
+[6.599579] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/pubsub_pkg/local_setup.bash\n'}
+[6.599632] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/pubsub_pkg/local_setup.sh\n'}
+[6.599691] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/pubsub_pkg/local_setup.zsh\n'}
+[6.599744] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/pubsub_pkg/local_setup.dsv\n'}
+[6.599799] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/pubsub_pkg/package.dsv\n'}
+[6.599889] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/ament_index/resource_index/packages/pubsub_pkg\n'}
+[6.599950] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/pubsub_pkg/cmake/pubsub_pkgConfig.cmake\n'}
+[6.599996] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/pubsub_pkg/cmake/pubsub_pkgConfig-version.cmake\n'}
+[6.600048] (pubsub_pkg) StdoutLine: {'line': b'-- Installing: /home/cagan/cpp-pubsub_ws/install/pubsub_pkg/share/pubsub_pkg/package.xml\n'}
+[6.601175] (pubsub_pkg) CommandEnded: {'returncode': 0}
+[6.612857] (pubsub_pkg) JobEnded: {'identifier': 'pubsub_pkg', 'rc': 0}
+[6.613239] (-) EventReactorShutdown: {}
